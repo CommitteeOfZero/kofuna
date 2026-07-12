@@ -24,11 +24,11 @@ void InvertProgressBar::paintEvent(QPaintEvent *ev) {
         QRect leftRect;
         QRect rect = bar->rect;
         QColor textColor = option->palette.text().color();
-        QColor alternateTextColor = option->palette.background().color();
+        QColor alternateTextColor = option->palette.window().color();
 
         painter->save();
         bool vertical = false, inverted = false;
-        vertical = (bar->orientation == Qt::Vertical);
+        vertical = (orientation() == Qt::Vertical);
         inverted = bar->invertedAppearance;
         if (vertical)
             rect = QRect(rect.left(), rect.top(), rect.height(),
