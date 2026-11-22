@@ -2,10 +2,12 @@
 
 QWidget {
     background: #000;
-    selection-background-color: #fff;
-    selection-color: #000;
     font: 13px "Tahoma";
     color: #fff;
+}
+
+QAbstractItemView::item:disabled {
+    color: #a0a0a0;
 }
 
 /******** CUSTOMISED CONTROLS ********/
@@ -61,6 +63,7 @@ QProgressBar {
     border: 1px solid #fff;
     text-align: center;
     font-weight: bold;
+    color: gray;
 }
 
 QProgressBar::chunk {
@@ -176,12 +179,6 @@ QComboBox::drop-down {
 
 QComboBox::down-arrow {
     image: url(:/kofuna/scrollbar/downarrow.png);
-}
-
-QAbstractScrollArea {
-    /* QTextEdit etc. */
-    /*border: 1px solid #fff;*/
-    padding: -6px;
 }
 
 QAbstractScrollArea#logBox {
