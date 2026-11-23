@@ -152,6 +152,37 @@ QCheckBox::indicator:checked:disabled:pressed {
     image: url(:/kofuna/checkbox/checked_disabled.png);
 }
 
+QTreeView::indicator {
+    width: 14px;
+    height: 14px;
+    padding-top: 2px;
+    subcontrol-position: left top;
+}
+QTreeView::indicator::indeterminate,
+QTreeView::indicator:unchecked,
+QTreeView::indicator:unchecked:hover,
+QTreeView::indicator:unchecked:pressed {
+    image: url(:/kofuna/checkbox/unchecked.png);
+}
+
+QTreeView::indicator:checked,
+QTreeView::indicator:checked:hover,
+QTreeView::indicator:checked:pressed {
+    image: url(:/kofuna/checkbox/checked.png);
+}
+
+QTreeView::indicator:unchecked:disabled,
+QTreeView::indicator:unchecked:disabled:hover,
+QTreeView::indicator:unchecked:disabled:pressed {
+    image: url(:/kofuna/checkbox/unchecked_disabled.png);
+}
+
+QTreeView::indicator:checked:disabled,
+QTreeView::indicator:checked:disabled:hover,
+QTreeView::indicator:checked:disabled:pressed {
+    image: url(:/kofuna/checkbox/checked_disabled.png);
+}
+
 QLineEdit {
     padding: 0px;
     padding-left: 4px;
