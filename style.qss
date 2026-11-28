@@ -158,7 +158,7 @@ QTreeView::indicator {
     padding-top: 2px;
     subcontrol-position: left top;
 }
-QTreeView::indicator::indeterminate,
+
 QTreeView::indicator:unchecked,
 QTreeView::indicator:unchecked:hover,
 QTreeView::indicator:unchecked:pressed {
@@ -181,6 +181,18 @@ QTreeView::indicator:checked:disabled,
 QTreeView::indicator:checked:disabled:hover,
 QTreeView::indicator:checked:disabled:pressed {
     image: url(:/kofuna/checkbox/checked_disabled.png);
+}
+
+QTreeView::indicator:indeterminate,
+QTreeView::indicator:indeterminate:hover,
+QTreeView::indicator:indeterminate:pressed {
+    image: url(:/kofuna/checkbox/partial.png);
+}
+
+QTreeView::indicator:indeterminate:disabled,
+QTreeView::indicator:indeterminate:disabled:hover,
+QTreeView::indicator:indeterminate:disabled:pressed {
+    image: url(:/kofuna/checkbox/partial_disabled.png);
 }
 
 QLineEdit {
