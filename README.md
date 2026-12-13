@@ -26,3 +26,7 @@ a.setStyleSheet(ts.readAll());
 * Use `InvertProgressBar` in place of `QProgressBar` for a pure white-on-black progress bar that remains readable.
 * Make a QFrame called `frame` filling the window to get a 1px dark border around `Qt::FramelessWindowHint` windows.
 * When using `QPushButtons` with icons, you'll likely want to change padding. Add a `'hasIcon' = true` dynamic property to your button.
+
+### Third-Party Assets
+
+* The `mute/` icons (`mute.png`, `unmute.png`, and `@2x` variants) are from [Google Material Symbols](https://fonts.google.com/icons) (`volume_off` and `volume_up`) by Google LLC, licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).

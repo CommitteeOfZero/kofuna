@@ -26,6 +26,16 @@ QLabel#headerImage {
     padding: 24px 0px;
 }
 
+QPushButton#MuteButton {
+    qproperty-icon: url(:/kofuna/mute/unmute.png) off,
+                    url(:/kofuna/mute/mute.png) on;
+    qproperty-iconSize: 16px 16px;
+}
+
+QPushButton#MuteButton:hover {
+    background: #202020;
+}
+
 /******** TAB BAR ********/
 
 QTabWidget::pane {

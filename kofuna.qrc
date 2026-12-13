@@ -25,5 +25,9 @@
         <file>checkbox/partial_disabled.png</file>
         <file>checkbox/partial_disabled@2x.png</file>
         <file>checkbox/partial@2x.png</file>
+        <file>mute/mute.png</file>
+        <file>mute/mute@2x.png</file>
+        <file>mute/unmute.png</file>
+        <file>mute/unmute@2x.png</file>
     </qresource>
 </RCC>
